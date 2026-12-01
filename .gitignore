@@ -123,6 +123,9 @@ config/privacy.yml
 # down ("deliberately TRACKED in this fork") for the CI failure that caused —
 # while it was ignored, CI checked out the repo without it and every declared
 # path read as an orphan. Do not restore the rule when reconciling this file.
+# System files this checkout three-way merges with upstream on update (#4326).
+# It describes this clone, not the project.
+config/system-overlay.txt
 portals.yml
 modes/_profile.md
 modes/_custom.md
@@ -597,3 +600,9 @@ data/interview-prep/
 .next/
 web/.next/
 web/out/
+
+# harvest-buildlist.mjs output — a generated, user-specific company list
+# (which companies YOU chose to track), and its --resume progress file.
+# Regenerate with `npm run harvest:buildlist`.
+buildlist-*.yml
+buildlist-*.yml.progress.json
