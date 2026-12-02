@@ -19,10 +19,9 @@
  * re-keying is an unverified hop: whatever the audits read is not necessarily
  * what the PDF ships.
  *
- * It has already failed in production. The Latham & Watkins letter submitted
- * 2026-07-15 contains a `profile_intro` paragraph ("I've spent 11+ years in
- * government technology consulting...") that appears nowhere in the audited
- * markdown. Both gates — the overclaim audit against Ground Truth and the voice
+ * It has already failed in production: a submitted letter carried a
+ * `profile_intro` paragraph that appeared nowhere in the audited markdown.
+ * Both gates — the overclaim audit against Ground Truth and the voice
  * audit against the Writing Voice Guidelines — read a document that was not the
  * one sent. A gate that gets a different document than the artifact is
  * decorative.
